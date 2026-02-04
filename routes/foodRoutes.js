@@ -21,7 +21,8 @@ router.get('/', (req, res) => {
           label: 'french'
         }
       ],
-      active: 'true'
+      active: 'true',
+      currentPath: req.path
     }
   )
 })

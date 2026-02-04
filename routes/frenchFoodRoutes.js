@@ -31,7 +31,8 @@ router.get('/', (req, res) => {
       header_title: 'Welcome to french cuisines!',
       pageType: 'french',
       links,
-      food: frenchFood
+      food: frenchFood,
+      currentPath: req.originalUrl
     })
 })
 
@@ -44,6 +45,7 @@ router.get('/camembert', (req, res) => {
       className: 'image_container',
       section_class: 'section',
       links,
+      currentPath: req.originalUrl
     })
 })
 
@@ -56,6 +58,7 @@ router.get('/cassoulet', (req, res) => {
       className: 'image_container',
       section_class: 'section',
       links,
+      currentPath: req.originalUrl
     })
 })
 
@@ -68,6 +71,7 @@ router.get('/escargots', (req, res) => {
       className: 'image_container',
       section_class: 'section',
       links,
+      currentPath: req.originalUrl
     })
 })
 
