@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food</title>
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+
+<body>
+  <%- include('../partials/header') -%>
+    <%- include('../partials/navBar') -%>
+      <main>
+        <section class="<%= section_class%>">
+          <div class="<%= className %>">
+            <img src=<%=src %> width="100%" height="auto">
+          </div>
+          <div>
+            <p>
+              <%= info %>
+            </p>
+          </div>
+        </section>
+      </main>
+      <%-include ('../partials/footer') -%>
+
+</body>
+
+</html>

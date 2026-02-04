@@ -1,0 +1,16 @@
+<%if(food){%>
+  <section>
+    <%food.forEach(food=> { %>
+      <h2 class="content_name">
+        <%=food.name%>
+      </h2>
+      <%if(food.ingredients){%>
+        <%food.ingredients.forEach(i=>{%>
+          <li>
+            <%=i%>
+          </li>
+          <%})%>
+            <%}%>
+              <% })%>
+  </section>
+  <%}%>

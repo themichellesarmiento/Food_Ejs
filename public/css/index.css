@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Lacquer&display=swap');
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  background-color: #CEC3C1;
+  margin: 0;
+  font-family: "Lacquer", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  min-height: 100%;
+}
+
+header,
+footer {
+  background-color: #87F5FB;
+  text-align: center;
+  padding: 0.5rem;
+  flex: 1;
+}
+
+h1 {
+  margin: 0;
+}
+
+li {
+  list-style-type: none;
+}
+
+main {
+  padding: 2rem;
+  flex: 2;
+}
+
+section {
+  padding: 0.5rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-around;
+  margin: 1rem 0rem;
+}
+
+.image_container {
+  width: 50%;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.active {
+  color: pink;
+}
