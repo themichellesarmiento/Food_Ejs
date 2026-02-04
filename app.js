@@ -13,7 +13,9 @@ app.set('view engine',"ejs")
 
 app.use((req, res, next) => {
   res.locals.currentPath = req.path
-  console.log(res.locals);
+  // console.log(res.locals);
+  // console.log(req);
+  console.log(req.path);
   next()
 })
 

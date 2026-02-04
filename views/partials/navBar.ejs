@@ -1,9 +1,9 @@
 <nav>
   <ul>
     <% links.forEach(l=>{%>
-      <%const isActive =currentPath===l.url%>
+      <%const isActive = currentPath === l.url%>
         <li class=<%=isActive ? "active" :"not_active" %>>
-          <a href="<%=l.url%>">
+          <a class=<%=isActive ? "active" :"not_active" %> href="<%=l.url%>">
             <%=l.label%>
           </a>
         </li>
