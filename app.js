@@ -18,11 +18,12 @@ app.use('/italian', italianFoodRouter)
 
 /*404 fallback */
 app.use((req, res) => {
-  if (req.method === "OPTIONS") {
-    return res.sendStatus(200);
-  }
+  res.status(404).send(`
+    <h2>Page Not Found!</h2>
+    <p>The page ${req.originalUrl} does not exist 😢 </p>
+    <a href="/">Back to Homepage</a>
+  `)
+})
 
-  res.status(404).json({ message: "Not found" });
-});
 
 export default app;
